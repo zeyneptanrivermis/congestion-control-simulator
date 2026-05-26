@@ -446,17 +446,6 @@ gcc -pthread -o node.exe node.c -lws2_32
 
 ---
 
-## Authors
-
-**Group Members:**
-- Student 1 (ID: 20220808038)
-- Student 2 (ID: 20230808010)
-
-**Assignment:** CSE 320 - Computer Networks  
-**Date:** April 2026
-
----
-
 ## License
 
 This project is for educational purposes as part of CSE 320 course.
