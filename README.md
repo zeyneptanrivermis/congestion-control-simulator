@@ -4,10 +4,6 @@
 
 This project implements a **TCP Tahoe Congestion Control Algorithm** simulator on a 6-node network topology. The simulator demonstrates how TCP Tahoe responds to network congestion through congestion window (cwnd) evolution, slow start, congestion avoidance, and packet loss recovery.
 
-**Algorithm Selected:** TCP Tahoe  
-**Student IDs:** 20220808038 + 20230808010  
-**Calculation:** (20220808038 + 20230808010) % 3 = 0 → TCP Tahoe ✅
-
 ---
 
 ## System Requirements
